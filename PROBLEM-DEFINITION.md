@@ -25,3 +25,7 @@
 <!--EndFragment-->
 </body>
 </html>
+
+
+
+Design an automatic, portable, user friendly wire cutting machine which should weigh less than 500gms and cut minimum 4 to 5 wires per minute occupying the space of 2ft*2ft*2ft and budget is less than 6000 Rs. It should sense the wire,cut the wire and stripp the wire and store them in dispensor and also it should cut the wire of 7 cm within 2-4 seconds.The machine typically feeds the wire in a reel by pulling it, the signal will be sent to a actuator which is based on sliding pair [mechan](http://mechanism.it/)ism.
