@@ -1,1 +1,16 @@
-GDZS
+**What is wire cutting machine?**
+
+Wire EDM machine uses a metallic wire (electrode) to cut a programmed contour in a workpiece. Extrusion dies and blanking punches are very often machined by wire cutting. In the machining area, each discharge creates a crater in the workpiece (material removal) and an impact on the tool (wear of the tool/electrode).
+
+**What type of machine are wire cutters?**
+
+Wire cutting machines may be designed to cut wire, cables, glass optical fiber, insulated cable, Kevlar, copper tubing, and many other materials. Wire cutting machines are automatic or semi-automatic machines that provide precise cutting of wire and cables.
+
+**Benefits of using a wire cutting machine**
+
+Wire cutting machines are essential to the manufacturing industry because of their precision and speed. Therefore, they allow you to make prototypes, micro parts, and fully functional products.
+
+How does a wire cutting machine cut?
+The wire cutting machine works by sending a current between the wire and the workpiece, causing millions of sparks to fly. Therefore, this sparking generates heat, about 15,000 degrees Fahrenheit—enough to melt away microscopic bits of the workpiece, creating fine cuts and intricate shapes.
+
+![diagram](https://commons.wikimedia.org/wiki/File:Wire_erosion.png#/media/File:Wire_erosion.png)
