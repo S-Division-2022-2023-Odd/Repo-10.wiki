@@ -1,5 +1,6 @@
-                                                                   #NEED STATEMENT
-                                                           # WIRE CUTTING AND STRIPPING MACHINE
+# NEED STATEMENT
+## WIRE CUTTING AND STRIPPING MACHINE
+                                                       
 
 
 
@@ -15,7 +16,9 @@ Wire cutting machines may be designed to cut wire, cables, glass optical fiber, 
 
 Wire cutting machines are essential to the manufacturing industry because of their precision and speed. Therefore, they allow you to make prototypes, micro parts, and fully functional products.
 
-How does a wire cutting machine cut?
+**How does a wire cutting machine cut?**
+
+We use rotating mechanism in this bot.
 The wire cutting machine works by sending a current between the wire and the workpiece, causing millions of sparks to fly. Therefore, this sparking generates heat, about 15,000 degrees Fahrenheit—enough to melt away microscopic bits of the workpiece, creating fine cuts and intricate shapes.
 
 ![diagram](https://commons.wikimedia.org/wiki/File:Wire_erosion.png#/media/File:Wire_erosion.png)
