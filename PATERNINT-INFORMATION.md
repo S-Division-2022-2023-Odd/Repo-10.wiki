@@ -14,3 +14,28 @@ How does a wire cutting machine cut?
 The wire cutting machine works by sending a current between the wire and the workpiece, causing millions of sparks to fly. Therefore, this sparking generates heat, about 15,000 degrees Fahrenheit—enough to melt away microscopic bits of the workpiece, creating fine cuts and intricate shapes.
 
 ![diagram](https://commons.wikimedia.org/wiki/File:Wire_erosion.png#/media/File:Wire_erosion.png)
+
+
+**Conclusion**
+
+In conclusion, a wire cutting machine is an excellent addition to any manufacturing company’s toolkit of machinery. But if you’ve never bought one before, it can be intimidating. 
+
+**COMPONENTS**
+
+Arduino nano
+
+A4988 Stepper driver
+
+Nextion HMI
+
+Micro servo motor
+
+wire cutter
+
+Custom PCB
+
+Some 3D printed parts
+
+CIRCUIT DIAGRAM
+
+![image](https://user-images.githubusercontent.com/120463406/209616487-8e691b9b-271e-4699-8464-e5a54f36a66c.png)
