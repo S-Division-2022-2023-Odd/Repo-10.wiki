@@ -36,6 +36,10 @@ Custom PCB
 
 Some 3D printed parts
 
-CIRCUIT DIAGRAM
+
+**CIRCUIT DIAGRAM**
 
 ![image](https://user-images.githubusercontent.com/120463406/209616487-8e691b9b-271e-4699-8464-e5a54f36a66c.png)
+
+**MODEL**
+![image](https://user-images.githubusercontent.com/120463406/209617090-0270c85e-3e08-44c2-9d09-26a8f0d28046.png)
