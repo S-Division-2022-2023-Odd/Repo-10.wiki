@@ -1,3 +1,8 @@
+                                                                    ****NEED STATEMANT****
+                                                           ****WIRE CUTTING AND STRIPPING MACHINE****
+
+
+
 **What is wire cutting machine?**
 
 Wire EDM machine uses a metallic wire (electrode) to cut a programmed contour in a workpiece. Extrusion dies and blanking punches are very often machined by wire cutting. In the machining area, each discharge creates a crater in the workpiece (material removal) and an impact on the tool (wear of the tool/electrode).
@@ -44,3 +49,7 @@ Some 3D printed parts
 **MODEL**
 
 ![image](https://user-images.githubusercontent.com/120463406/209617090-0270c85e-3e08-44c2-9d09-26a8f0d28046.png)
+
+**VIDEO**
+
+https://www.youtube.com/watch?v=Jl6ZATZypAQ
