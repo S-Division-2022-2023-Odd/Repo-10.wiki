@@ -1,5 +1,5 @@
-                                                                   **NEED STATEMENT**
-                                                           **WIRE CUTTING AND STRIPPING MACHINE**
+                                                                   #NEED STATEMENT
+                                                           # WIRE CUTTING AND STRIPPING MACHINE
 
 
 
