@@ -18,4 +18,6 @@
 
 *Comparing nylon rod & plastic rod , plastic rod has lesser embodied energy about 86 mj/kg. Therefore plastic rod can be used.
 
-*L-clamp made of mild-steel which is having 158mj/kg embodied energy . Here we can use plywood which is having 42mj/kg embodird energy.
+*L-clamp made of mild-steel which is having 158mj/kg embodied energy . Here we can use plywood which is having 42mj/kg embodied energy.
+
+*In nuts and bolts we can use nuts bolts made up of steel it reduce about 79% of embodied energy.
